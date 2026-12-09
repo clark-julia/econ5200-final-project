@@ -1,0 +1,15 @@
+{
+ "question": "Does Philadelphia's sweetened beverage tax reduce the amount of these beverages that are bought?",
+ "design": "DiD",
+ "estimand": "effect on the treated",
+ "estimate": -0.05546652017034992,
+ "se": 0.042069035415786375,
+ "n": 648,
+ "unit": "log grams",
+ "baseline": 25.194806577820483,
+ "robustness_value": 0.053858575798708855,
+ "se_placebo": 0.1283094360681696,
+ "t_crit_cluster": 2.306004135204166,
+ "t_crit_placebo": 2.3646242515927844,
+ "tax_rate_cents_per_oz": 1.5
+}
