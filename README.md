@@ -45,7 +45,7 @@ To reproduce `results.json`: [python src/analysis.py]
 
 ## Video Presentation
 
-🎥 [Watch the 5-minute recommendation brief](https://youtube.com/your-unlisted-link)
+🎥 [Watch the 5-minute recommendation brief](https://youtu.be/qUHQmo7FfzM))
 
 ## Adversarial Q&A
 
