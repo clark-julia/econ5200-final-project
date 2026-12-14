@@ -70,7 +70,7 @@ st.caption(
     f"The ranges come from the estimate plus or minus normal noise in the data (standard error "
     f"{r['se']:.3f} for the likely range, {r['se_placebo']:.3f} for the wider one, which is wider because "
     "only one city had the tax). They don't cover hidden problems, which is what the slider is for. "
-    f"Something hidden that explains {r['robustness_value']:.1%} of what's left in both the tax and " "
+    f"Something hidden that explains {r['robustness_value']:.1%} of what's left in both the tax and "
     "sales would be enough to wipe out the estimate."
 )
 
