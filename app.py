@@ -5,8 +5,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.ticker import PercentFormatter
 
-st.set_page_config(page_title="Philadelphia Soda Tax", layout="wide")
-st.title("Did Philadelphia's soda tax cut how much people buy?")
+st.set_page_config(page_title="Philadelphia Sweetened Beverage Tax", layout="wide")
+st.title("Did Philadelphia's sweetened beverage tax cut how much people buy?")
 st.markdown("How much did the 1.5 cent per ounce tax change what people bought? "
             "Made for the city, which is deciding whether to keep or change it.")
 
@@ -31,7 +31,7 @@ bias_pct = st.sidebar.slider(
 bias = bias_pct / 100
 
 city_share = st.sidebar.slider(
-    "How much of the area's soda sales happen inside Philadelphia?", 0.10, 1.00, 1.00, 0.05,
+    "How much of the area's sweetened beverage sales happen inside Philadelphia?", 0.10, 1.00, 1.00, 0.05,
     format="%.2f")
 target = st.sidebar.slider("How big a drop would count as a win? (%)", 1, 30, 10, 1)
 
@@ -48,7 +48,7 @@ lo, hi = pred - r["t_crit_cluster"] * se, pred + r["t_crit_cluster"] * se
 plo, phi = pred - r["t_crit_placebo"] * se_pl, pred + r["t_crit_placebo"] * se_pl
 
 c1, c2, c3 = st.columns(3)
-c1.metric("Change in soda sales (whole metro)", f"{pct(pred):+.1%}")
+c1.metric("Change in sweetened beverage sales (whole metro)", f"{pct(pred):+.1%}")
 c2.metric("Likely range", f"{pct(lo):+.1%} to {pct(hi):+.1%}")
 c3.metric("Wider range (more cautious)", f"{pct(plo):+.1%} to {pct(phi):+.1%}")
 
